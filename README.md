@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/natebutlerexplains/"><img src="https://img.shields.io/badge/Follow_on_LinkedIn-Nate_Butler,_CISM-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Follow Nate Butler on LinkedIn"></a>
   &nbsp;
-  <a href="#all-posts"><img src="https://img.shields.io/badge/Posts-3-5CE1E6?style=for-the-badge" alt="3 posts"></a>
+  <a href="#all-posts"><img src="https://img.shields.io/badge/Posts-4-5CE1E6?style=for-the-badge" alt="4 posts"></a>
   &nbsp;
   <a href="#how-to-download"><img src="https://img.shields.io/badge/Free_to_download-GIF_%2B_18%C3%9724_PNG-0B2238?style=for-the-badge" alt="Free to download"></a>
 </p>
@@ -24,6 +24,11 @@
 <table>
   <tr>
     <td width="33%" align="center" valign="top">
+      <a href="posts/2026/2026-12-15_securing-copilot-and-cowork/"><img src="posts/2026/2026-12-15_securing-copilot-and-cowork/preview-side-1.jpg" alt="Securing Copilot and Cowork"></a><br>
+      <b><a href="posts/2026/2026-12-15_securing-copilot-and-cowork/">Securing Copilot and Cowork</a></b><br>
+      <sub>Microsoft 365 Copilot · two-sided field poster<br>Dec 15, 2026</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
       <a href="posts/2026/2026-12-15_mcp-server-for-it-admins/"><img src="posts/2026/2026-12-15_mcp-server-for-it-admins/preview-side-1.jpg" alt="Microsoft MCP Server for IT Admins: Five gates before Entra changes"></a><br>
       <b><a href="posts/2026/2026-12-15_mcp-server-for-it-admins/">Five gates before Entra changes</a></b><br>
       <sub>Microsoft MCP Server for IT Admins · two-sided field poster<br>Dec 15, 2026</sub>
@@ -32,11 +37,6 @@
       <a href="posts/2026/2026-12-14_dart-agentic-intrusion-containment/"><img src="posts/2026/2026-12-14_dart-agentic-intrusion-containment/preview-side-1.jpg" alt="Microsoft DART: Containing an agentic intrusion"></a><br>
       <b><a href="posts/2026/2026-12-14_dart-agentic-intrusion-containment/">Containing an agentic intrusion</a></b><br>
       <sub>Microsoft DART runbook · two-sided field poster<br>Dec 14, 2026</sub>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <a href="posts/2027/2027-01-13_entra-every-moving-part/"><img src="posts/2027/2027-01-13_entra-every-moving-part/preview.jpg" alt="Microsoft Entra: Every Moving Part"></a><br>
-      <b><a href="posts/2027/2027-01-13_entra-every-moving-part/">Microsoft Entra: Every Moving Part</a></b><br>
-      <sub>Mind map · scheduled<br>Jan 13, 2027</sub>
     </td>
   </tr>
 </table>
@@ -50,6 +50,7 @@ Newest first. Each folder has the GIF, any print files and a short page with the
 | Date | Post | Topics | Downloads |
 |---|---|---|---|
 | 2027‑01‑13 *(scheduled)* | [Microsoft Entra: Every Moving Part](posts/2027/2027-01-13_entra-every-moving-part/) | Identity · Entra | GIF |
+| 2026‑12‑15 | [Securing Copilot and Cowork: The controls and the order to turn them on](posts/2026/2026-12-15_securing-copilot-and-cowork/) | AI security · Data security · Microsoft 365 Copilot | 2 GIFs · 2 posters (18×24) |
 | 2026‑12‑15 | [Microsoft MCP Server for IT Admins: Five gates before Entra changes](posts/2026/2026-12-15_mcp-server-for-it-admins/) | AI security · Identity · Entra | 2 GIFs · 2 posters (18×24) |
 | 2026‑12‑14 | [Microsoft DART: Containing an agentic intrusion](posts/2026/2026-12-14_dart-agentic-intrusion-containment/) | Incident response · Identity · Defender | 2 GIFs · 2 posters (18×24) |
 
@@ -65,8 +66,12 @@ The same list is in [`catalog.csv`](catalog.csv) if you want to filter or sort i
 - [Microsoft DART: Containing an agentic intrusion](posts/2026/2026-12-14_dart-agentic-intrusion-containment/)
 
 **AI security and agents**
+- [Securing Copilot and Cowork: The controls and the order to turn them on](posts/2026/2026-12-15_securing-copilot-and-cowork/)
 - [Microsoft MCP Server for IT Admins: Five gates before Entra changes](posts/2026/2026-12-15_mcp-server-for-it-admins/)
 - [Microsoft DART: Containing an agentic intrusion](posts/2026/2026-12-14_dart-agentic-intrusion-containment/)
+
+**Microsoft 365 Copilot and data security**
+- [Securing Copilot and Cowork: The controls and the order to turn them on](posts/2026/2026-12-15_securing-copilot-and-cowork/)
 
 **Incident response and Microsoft Defender**
 - [Microsoft DART: Containing an agentic intrusion](posts/2026/2026-12-14_dart-agentic-intrusion-containment/)
