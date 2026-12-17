@@ -76,6 +76,16 @@ The same list is in [`catalog.csv`](catalog.csv) if you want to filter or sort i
 
 ---
 
+## Extras
+
+Mind maps made for the archive but not posted on LinkedIn.
+
+| Date | Extra | Downloads |
+|---|---|---|
+| 2026‑12‑17 | [Microsoft Sentinel: Every Moving Part](extras/2026-12-17_sentinel-every-moving-part/) | PNG · linked PDF |
+
+---
+
 ## Browse by topic
 
 **Every Moving Part mind maps**
