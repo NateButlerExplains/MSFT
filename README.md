@@ -12,9 +12,9 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/natebutlerexplains/"><img src="https://img.shields.io/badge/Follow_on_LinkedIn-Nate_Butler,_CISM-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Follow Nate Butler on LinkedIn"></a>
   &nbsp;
-  <a href="#all-posts"><img src="https://img.shields.io/badge/Posts-7-5CE1E6?style=for-the-badge" alt="7 posts"></a>
+  <a href="#all-posts"><img src="https://img.shields.io/badge/Posts-8-5CE1E6?style=for-the-badge" alt="8 posts"></a>
   &nbsp;
-  <a href="#every-moving-part-mind-maps"><img src="https://img.shields.io/badge/Mind_maps-4-7A5CFA?style=for-the-badge" alt="4 mind maps"></a>
+  <a href="#every-moving-part-mind-maps"><img src="https://img.shields.io/badge/Mind_maps-5-7A5CFA?style=for-the-badge" alt="5 mind maps"></a>
   &nbsp;
   <a href="#how-to-download"><img src="https://img.shields.io/badge/Free_to_download-GIF_%2B_print_PNG-0B2238?style=for-the-badge" alt="Free to download"></a>
 </p>
@@ -26,6 +26,11 @@
 <table>
   <tr>
     <td width="33%" align="center" valign="top">
+      <a href="posts/2026/2026-12-17_saf-every-moving-part/"><img src="posts/2026/2026-12-17_saf-every-moving-part/preview.jpg" alt="Microsoft Security Adoption Framework: Every Moving Part"></a><br>
+      <b><a href="posts/2026/2026-12-17_saf-every-moving-part/">Microsoft Security Adoption Framework: Every Moving Part</a></b><br>
+      <sub>Every Moving Part mind map #5<br>Dec 17, 2026</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
       <a href="posts/2026/2026-12-16_ai-enabled-attacks-explained/"><img src="posts/2026/2026-12-16_ai-enabled-attacks-explained/preview.jpg" alt="AI-enabled attacks explained: How to protect your environment"></a><br>
       <b><a href="posts/2026/2026-12-16_ai-enabled-attacks-explained/">AI-enabled attacks explained: How to protect your environment</a></b><br>
       <sub>Microsoft Learn · SAF guidance · field poster<br>Dec 16, 2026</sub>
@@ -35,11 +40,6 @@
       <b><a href="posts/2026/2026-12-15_dart-agentic-intrusion-containment/">Microsoft DART: Containing an agentic intrusion</a></b><br>
       <sub>Microsoft DART runbook · two-sided field poster<br>Dec 15, 2026</sub>
     </td>
-    <td width="33%" align="center" valign="top">
-      <a href="posts/2026/2026-11-23_defender-isoc-workspace-guide/"><img src="posts/2026/2026-11-23_defender-isoc-workspace-guide/preview.jpg" alt="Microsoft Defender ISOC: Workspace Guide"></a><br>
-      <b><a href="posts/2026/2026-11-23_defender-isoc-workspace-guide/">Microsoft Defender ISOC: Workspace Guide</a></b><br>
-      <sub>Every Moving Part mind map<br>Nov 23, 2026</sub>
-    </td>
   </tr>
 </table>
 
@@ -47,7 +47,7 @@
 
 ## Every Moving Part mind maps
 
-A whole Microsoft product or workload on one page, mapped from its hub. **4 mind maps so far**, oldest first.
+A whole Microsoft product or workload on one page, mapped from its hub. **5 mind maps so far**, oldest first.
 
 | # | Date | Mind map |
 |---|---|---|
@@ -55,6 +55,7 @@ A whole Microsoft product or workload on one page, mapped from its hub. **4 mind
 | 2 | 2026‑10‑28 | [Microsoft 365 E7 + ISOC: Every Moving Part](posts/2026/2026-10-28_m365-e7-isoc-every-moving-part/) |
 | 3 | 2026‑11‑11 | [Microsoft Agent 365: Every Moving Part](posts/2026/2026-11-11_agent-365-every-moving-part/) |
 | 4 | 2026‑11‑23 | [Microsoft Defender ISOC: Workspace Guide](posts/2026/2026-11-23_defender-isoc-workspace-guide/) |
+| 5 | 2026‑12‑17 | [Microsoft Security Adoption Framework: Every Moving Part](posts/2026/2026-12-17_saf-every-moving-part/) |
 
 ---
 
@@ -64,6 +65,7 @@ Newest first. Each folder has the GIF, any print files and a short page with the
 
 | Date | Post | Topics | Downloads |
 |---|---|---|---|
+| 2026‑12‑17 | [Microsoft Security Adoption Framework: Every Moving Part](posts/2026/2026-12-17_saf-every-moving-part/) | Microsoft Security Adoption Framework · Zero Trust · AI security | PNG · PDF |
 | 2026‑12‑16 | [AI-enabled attacks explained: How to protect your environment](posts/2026/2026-12-16_ai-enabled-attacks-explained/) | Incident response · AI security · Identity | GIF · poster (18×24) |
 | 2026‑12‑15 | [Microsoft DART: Containing an agentic intrusion](posts/2026/2026-12-15_dart-agentic-intrusion-containment/) | Incident response · Identity · Microsoft Defender | 2 GIFs · 2 posters (18×24) |
 | 2026‑11‑23 | [Microsoft Defender ISOC: Workspace Guide](posts/2026/2026-11-23_defender-isoc-workspace-guide/) | Security operations · Microsoft Defender · Microsoft Sentinel | GIF |
@@ -89,12 +91,14 @@ Mind maps made for the archive but not posted on LinkedIn.
 ## Browse by topic
 
 **Every Moving Part mind maps**
+- [Microsoft Security Adoption Framework: Every Moving Part](posts/2026/2026-12-17_saf-every-moving-part/)
 - [Microsoft Defender ISOC: Workspace Guide](posts/2026/2026-11-23_defender-isoc-workspace-guide/)
 - [Microsoft Agent 365: Every Moving Part](posts/2026/2026-11-11_agent-365-every-moving-part/)
 - [Microsoft 365 E7 + ISOC: Every Moving Part](posts/2026/2026-10-28_m365-e7-isoc-every-moving-part/)
 - [Microsoft Defender for Endpoint: Every Moving Part](posts/2026/2026-10-21_defender-for-endpoint-every-moving-part/)
 
 **AI security and agents**
+- [Microsoft Security Adoption Framework: Every Moving Part](posts/2026/2026-12-17_saf-every-moving-part/)
 - [AI-enabled attacks explained: How to protect your environment](posts/2026/2026-12-16_ai-enabled-attacks-explained/)
 - [Microsoft Agent 365: Every Moving Part](posts/2026/2026-11-11_agent-365-every-moving-part/)
 - [Microsoft Perception: Red, Green, Blue agents working together](posts/2026/2026-11-04_microsoft-perception-red-green-blue-agents/)
