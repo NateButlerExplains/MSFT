@@ -1,20 +1,22 @@
 <p align="center">
-  <img src="assets/banner.jpg" alt="Nate Butler Explains: Microsoft security, drawn to be printed" width="100%">
+  <img src="assets/banner.jpg" alt="Nate Butler Explains: Microsoft security, mapped and explained" width="100%">
 </p>
 
 <h1 align="center">Nate Butler Explains · Microsoft archive</h1>
 
 <p align="center">
-  <b>Full-quality downloads of every “Nate Butler Explains” post:</b> the original GIFs without LinkedIn’s compression, plus print-ready 18×24 posters.<br>
-  Microsoft security, identity and AI, fact-checked against Microsoft Learn.
+  <b>Full-quality downloads of every “Nate Butler Explains” post:</b> the GIFs as posted, plus print-ready 18×24 posters where a post has one.<br>
+  Microsoft security, identity and AI, fact-checked against Microsoft Learn and the sources listed on each post.
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/natebutlerexplains/"><img src="https://img.shields.io/badge/Follow_on_LinkedIn-Nate_Butler,_CISM-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Follow Nate Butler on LinkedIn"></a>
   &nbsp;
-  <a href="#all-posts"><img src="https://img.shields.io/badge/Posts-4-5CE1E6?style=for-the-badge" alt="4 posts"></a>
+  <a href="#all-posts"><img src="https://img.shields.io/badge/Posts-7-5CE1E6?style=for-the-badge" alt="7 posts"></a>
   &nbsp;
-  <a href="#how-to-download"><img src="https://img.shields.io/badge/Free_to_download-GIF_%2B_18%C3%9724_PNG-0B2238?style=for-the-badge" alt="Free to download"></a>
+  <a href="#every-moving-part-mind-maps"><img src="https://img.shields.io/badge/Mind_maps-4-7A5CFA?style=for-the-badge" alt="4 mind maps"></a>
+  &nbsp;
+  <a href="#how-to-download"><img src="https://img.shields.io/badge/Free_to_download-GIF_%2B_print_PNG-0B2238?style=for-the-badge" alt="Free to download"></a>
 </p>
 
 ---
@@ -24,22 +26,35 @@
 <table>
   <tr>
     <td width="33%" align="center" valign="top">
-      <a href="posts/2026/2026-12-15_securing-copilot-and-cowork/"><img src="posts/2026/2026-12-15_securing-copilot-and-cowork/preview-side-1.jpg" alt="Securing Copilot and Cowork"></a><br>
-      <b><a href="posts/2026/2026-12-15_securing-copilot-and-cowork/">Securing Copilot and Cowork</a></b><br>
-      <sub>Microsoft 365 Copilot · two-sided field poster<br>Dec 15, 2026</sub>
+      <a href="posts/2026/2026-12-16_ai-enabled-attacks-explained/"><img src="posts/2026/2026-12-16_ai-enabled-attacks-explained/preview.jpg" alt="AI-enabled attacks explained: How to protect your environment"></a><br>
+      <b><a href="posts/2026/2026-12-16_ai-enabled-attacks-explained/">AI-enabled attacks explained: How to protect your environment</a></b><br>
+      <sub>Microsoft Learn · SAF guidance · field poster<br>Dec 16, 2026</sub>
     </td>
     <td width="33%" align="center" valign="top">
-      <a href="posts/2026/2026-12-15_mcp-server-for-it-admins/"><img src="posts/2026/2026-12-15_mcp-server-for-it-admins/preview-side-1.jpg" alt="Microsoft MCP Server for IT Admins: Five gates before Entra changes"></a><br>
-      <b><a href="posts/2026/2026-12-15_mcp-server-for-it-admins/">Five gates before Entra changes</a></b><br>
-      <sub>Microsoft MCP Server for IT Admins · two-sided field poster<br>Dec 15, 2026</sub>
+      <a href="posts/2026/2026-12-15_dart-agentic-intrusion-containment/"><img src="posts/2026/2026-12-15_dart-agentic-intrusion-containment/preview-side-1.jpg" alt="Microsoft DART: Containing an agentic intrusion"></a><br>
+      <b><a href="posts/2026/2026-12-15_dart-agentic-intrusion-containment/">Microsoft DART: Containing an agentic intrusion</a></b><br>
+      <sub>Microsoft DART runbook · two-sided field poster<br>Dec 15, 2026</sub>
     </td>
     <td width="33%" align="center" valign="top">
-      <a href="posts/2026/2026-12-14_dart-agentic-intrusion-containment/"><img src="posts/2026/2026-12-14_dart-agentic-intrusion-containment/preview-side-1.jpg" alt="Microsoft DART: Containing an agentic intrusion"></a><br>
-      <b><a href="posts/2026/2026-12-14_dart-agentic-intrusion-containment/">Containing an agentic intrusion</a></b><br>
-      <sub>Microsoft DART runbook · two-sided field poster<br>Dec 14, 2026</sub>
+      <a href="posts/2026/2026-11-23_defender-isoc-workspace-guide/"><img src="posts/2026/2026-11-23_defender-isoc-workspace-guide/preview.jpg" alt="Microsoft Defender ISOC: Workspace Guide"></a><br>
+      <b><a href="posts/2026/2026-11-23_defender-isoc-workspace-guide/">Microsoft Defender ISOC: Workspace Guide</a></b><br>
+      <sub>Every Moving Part mind map<br>Nov 23, 2026</sub>
     </td>
   </tr>
 </table>
+
+---
+
+## Every Moving Part mind maps
+
+A whole Microsoft product or workload on one page, mapped from its hub. **4 mind maps so far**, oldest first.
+
+| # | Date | Mind map |
+|---|---|---|
+| 1 | 2026‑10‑21 | [Microsoft Defender for Endpoint: Every Moving Part](posts/2026/2026-10-21_defender-for-endpoint-every-moving-part/) |
+| 2 | 2026‑10‑28 | [Microsoft 365 E7 + ISOC: Every Moving Part](posts/2026/2026-10-28_m365-e7-isoc-every-moving-part/) |
+| 3 | 2026‑11‑11 | [Microsoft Agent 365: Every Moving Part](posts/2026/2026-11-11_agent-365-every-moving-part/) |
+| 4 | 2026‑11‑23 | [Microsoft Defender ISOC: Workspace Guide](posts/2026/2026-11-23_defender-isoc-workspace-guide/) |
 
 ---
 
@@ -49,10 +64,13 @@ Newest first. Each folder has the GIF, any print files and a short page with the
 
 | Date | Post | Topics | Downloads |
 |---|---|---|---|
-| 2027‑01‑13 *(scheduled)* | [Microsoft Entra: Every Moving Part](posts/2027/2027-01-13_entra-every-moving-part/) | Identity · Entra | GIF |
-| 2026‑12‑15 | [Securing Copilot and Cowork: The controls and the order to turn them on](posts/2026/2026-12-15_securing-copilot-and-cowork/) | AI security · Data security · Microsoft 365 Copilot | 2 GIFs · 2 posters (18×24) |
-| 2026‑12‑15 | [Microsoft MCP Server for IT Admins: Five gates before Entra changes](posts/2026/2026-12-15_mcp-server-for-it-admins/) | AI security · Identity · Entra | 2 GIFs · 2 posters (18×24) |
-| 2026‑12‑14 | [Microsoft DART: Containing an agentic intrusion](posts/2026/2026-12-14_dart-agentic-intrusion-containment/) | Incident response · Identity · Defender | 2 GIFs · 2 posters (18×24) |
+| 2026‑12‑16 | [AI-enabled attacks explained: How to protect your environment](posts/2026/2026-12-16_ai-enabled-attacks-explained/) | Incident response · AI security · Identity | GIF · poster (18×24) |
+| 2026‑12‑15 | [Microsoft DART: Containing an agentic intrusion](posts/2026/2026-12-15_dart-agentic-intrusion-containment/) | Incident response · Identity · Microsoft Defender | 2 GIFs · 2 posters (18×24) |
+| 2026‑11‑23 | [Microsoft Defender ISOC: Workspace Guide](posts/2026/2026-11-23_defender-isoc-workspace-guide/) | Security operations · Microsoft Defender · Microsoft Sentinel | GIF |
+| 2026‑11‑11 | [Microsoft Agent 365: Every Moving Part](posts/2026/2026-11-11_agent-365-every-moving-part/) | AI agents · Microsoft Agent 365 · AI security | GIF |
+| 2026‑11‑04 | [Microsoft Perception: Red, Green, Blue agents working together](posts/2026/2026-11-04_microsoft-perception-red-green-blue-agents/) | AI agents · Microsoft Defender · Microsoft Perception | GIF |
+| 2026‑10‑28 | [Microsoft 365 E7 + ISOC: Every Moving Part](posts/2026/2026-10-28_m365-e7-isoc-every-moving-part/) | Security operations · Microsoft Defender · Microsoft Sentinel · Microsoft 365 | GIF |
+| 2026‑10‑21 | [Microsoft Defender for Endpoint: Every Moving Part](posts/2026/2026-10-21_defender-for-endpoint-every-moving-part/) | Endpoint security · Microsoft Defender · Zero Trust | GIF |
 
 The same list is in [`catalog.csv`](catalog.csv) if you want to filter or sort it.
 
@@ -60,31 +78,39 @@ The same list is in [`catalog.csv`](catalog.csv) if you want to filter or sort i
 
 ## Browse by topic
 
-**Identity and Microsoft Entra**
-- [Microsoft Entra: Every Moving Part](posts/2027/2027-01-13_entra-every-moving-part/)
-- [Microsoft MCP Server for IT Admins: Five gates before Entra changes](posts/2026/2026-12-15_mcp-server-for-it-admins/)
-- [Microsoft DART: Containing an agentic intrusion](posts/2026/2026-12-14_dart-agentic-intrusion-containment/)
+**Every Moving Part mind maps**
+- [Microsoft Defender ISOC: Workspace Guide](posts/2026/2026-11-23_defender-isoc-workspace-guide/)
+- [Microsoft Agent 365: Every Moving Part](posts/2026/2026-11-11_agent-365-every-moving-part/)
+- [Microsoft 365 E7 + ISOC: Every Moving Part](posts/2026/2026-10-28_m365-e7-isoc-every-moving-part/)
+- [Microsoft Defender for Endpoint: Every Moving Part](posts/2026/2026-10-21_defender-for-endpoint-every-moving-part/)
 
 **AI security and agents**
-- [Securing Copilot and Cowork: The controls and the order to turn them on](posts/2026/2026-12-15_securing-copilot-and-cowork/)
-- [Microsoft MCP Server for IT Admins: Five gates before Entra changes](posts/2026/2026-12-15_mcp-server-for-it-admins/)
-- [Microsoft DART: Containing an agentic intrusion](posts/2026/2026-12-14_dart-agentic-intrusion-containment/)
+- [AI-enabled attacks explained: How to protect your environment](posts/2026/2026-12-16_ai-enabled-attacks-explained/)
+- [Microsoft Agent 365: Every Moving Part](posts/2026/2026-11-11_agent-365-every-moving-part/)
+- [Microsoft Perception: Red, Green, Blue agents working together](posts/2026/2026-11-04_microsoft-perception-red-green-blue-agents/)
 
-**Microsoft 365 Copilot and data security**
-- [Securing Copilot and Cowork: The controls and the order to turn them on](posts/2026/2026-12-15_securing-copilot-and-cowork/)
+**Security operations, Defender and Sentinel**
+- [Microsoft Defender ISOC: Workspace Guide](posts/2026/2026-11-23_defender-isoc-workspace-guide/)
+- [Microsoft 365 E7 + ISOC: Every Moving Part](posts/2026/2026-10-28_m365-e7-isoc-every-moving-part/)
+- [Microsoft Defender for Endpoint: Every Moving Part](posts/2026/2026-10-21_defender-for-endpoint-every-moving-part/)
 
-**Incident response and Microsoft Defender**
-- [Microsoft DART: Containing an agentic intrusion](posts/2026/2026-12-14_dart-agentic-intrusion-containment/)
+**Incident response**
+- [AI-enabled attacks explained: How to protect your environment](posts/2026/2026-12-16_ai-enabled-attacks-explained/)
+- [Microsoft DART: Containing an agentic intrusion](posts/2026/2026-12-15_dart-agentic-intrusion-containment/)
+
+**Identity**
+- [AI-enabled attacks explained: How to protect your environment](posts/2026/2026-12-16_ai-enabled-attacks-explained/)
+- [Microsoft DART: Containing an agentic intrusion](posts/2026/2026-12-15_dart-agentic-intrusion-containment/)
 
 ---
 
 ## How to download
 
 1. Open a post folder above.
-2. Click the file you want (`.gif` for the animation, `_print-18x24-300dpi.png` for the poster).
+2. Click the file you want (`.gif` for the animation, `_print-18x24-300dpi.png` for the poster, where there is one).
 3. Click **Download raw file** (the ↓ icon on the right). That gives you the original, uncompressed file.
 
-**Printing:** the posters are 5400 × 7200 px at 300 dpi, made for **18 × 24 in** (or A2 with a little trim). Nothing important sits within half an inch of the edge.
+**Printing:** the field posters are 5400 × 7200 px at 300 dpi, made for **18 × 24 in** (or A2 with a little trim). Nothing important sits within half an inch of the edge.
 
 ---
 
@@ -113,8 +139,8 @@ catalog.csv                                       ← every post in one table
 ## Using these
 
 - Free to download, print, pin up and share with your team. Please credit **Nate Butler Explains** and link back to [LinkedIn](https://www.linkedin.com/in/natebutlerexplains/) or this page.
-- Facts are checked against Microsoft Learn and Microsoft’s own blogs on the date shown on each poster. Microsoft updates its products often, so check the linked sources before you make a change in production.
-- This is independent work. It isn’t made, sponsored or endorsed by Microsoft. Microsoft, Entra, Intune, Defender and related names and icons are trademarks of the Microsoft group of companies, and the product icons are Microsoft’s official architecture icons.
+- Facts are checked against the sources listed on each post (mostly Microsoft Learn and Microsoft’s own blogs) on the date shown. Microsoft updates its products often, so check the linked sources before you make a change in production.
+- This is independent work. It isn’t made, sponsored or endorsed by Microsoft. Microsoft, Entra, Intune, Defender, Sentinel, Agent 365, Perception and related names and icons are trademarks of the Microsoft group of companies, and the product icons are Microsoft’s official architecture icons.
 
 ---
 
